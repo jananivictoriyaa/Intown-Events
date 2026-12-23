@@ -1,0 +1,89 @@
+.user-history {
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.user-history h2 {
+  color: #e50914;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Section styling */
+.history-section {
+  margin-bottom: 30px;
+  background-color: #fafafa;
+  border-radius: 10px;
+  padding: 15px 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.history-section h3 {
+  color: #e50914;
+  border-bottom: 2px solid #e50914;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.history-section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.history-section li {
+  padding: 10px 12px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+}
+
+.history-section li strong {
+  color: #333;
+}
+
+.history-section li:last-child {
+  border-bottom: none;
+}
+
+.history-section p {
+  color: #666;
+  font-style: italic;
+  margin: 8px 0;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .user-history {
+    padding: 15px;
+  }
+
+  .history-section li {
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 14px;
+  }
+
+  .history-section h3 {
+    font-size: 16px;
+  }
+}

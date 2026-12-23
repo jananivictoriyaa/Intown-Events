@@ -1,0 +1,259 @@
+/* ===== USER PROFILE MAIN CONTAINER ===== */
+.user-profile-container {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* ===== LEFT MENU ===== */
+.profile-menu {
+  flex: 1;
+  min-width: 220px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 20px;
+  align-self: flex-start;
+}
+
+.profile-menu h2 {
+  color: #e50914;
+  font-size: 22px;
+  margin-bottom: 20px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.profile-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.profile-menu li {
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  text-align: center;
+}
+
+.profile-menu li:hover,
+.profile-menu li.active {
+  background: #e50914;
+  color: #fff;
+  font-weight: 600;
+  transform: translateX(3px);
+}
+
+/* ===== RIGHT CONTENT ===== */
+.profile-content {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ===== PROFILE SECTION CARD ===== */
+.profile-section {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.profile-section h3 {
+  color: #e50914;
+  font-size: 20px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 8px;
+}
+
+/* ===== INPUTS & BUTTONS ===== */
+.profile-section input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.profile-section button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-right: 10px;
+  transition: all 0.3s ease;
+}
+
+.profile-section button:hover {
+  opacity: 0.9;
+}
+
+.profile-section .save-btn {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.profile-section .edit-btn {
+  background-color: #007bff;
+  color: #fff;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 900px) {
+  .user-profile-container {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .profile-menu {
+    position: relative;
+    top: 0;
+    margin-bottom: 20px;
+  }
+
+  .profile-menu li {
+    text-align: left;
+  }
+}
+
+/* ===== TICKET CARDS ===== */
+.ticket-card {
+  display: flex;
+  gap: 20px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ticket-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.ticket-img {
+  width: 140px;
+  height: 90px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.ticket-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ticket-info h4 {
+  margin: 0 0 5px;
+  color: #e50914;
+  font-size: 18px;
+}
+
+.ticket-info p {
+  margin: 3px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.ticket-price {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.ticket-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ticket-badge.upcoming {
+  background-color: #28a745;
+}
+
+.ticket-badge.past {
+  background-color: #6c757d;
+}
+
+.section-total {
+  text-align: right;
+  font-weight: 600;
+  color: #e50914;
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+/* ===== TICKET BUTTONS ===== */
+.ticket-btn {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #fff;
+  background-color: #e50914;
+  transition: background-color 0.2s;
+}
+
+.ticket-btn:hover {
+  background-color: #b80710;
+}
+
+.cancel-btn {
+  background-color: #6c757d;
+}
+
+.cancel-btn:hover {
+  background-color: #5a6268;
+}
+/* ===== BACK BUTTON ===== */
+.back-home-btn {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  background-color: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-size: 15px;
+  z-index: 10;
+}
+
+.back-home-btn:hover {
+  background-color: #ffcc00;
+  color: #000;
+  transform: translateY(-2px);
+}

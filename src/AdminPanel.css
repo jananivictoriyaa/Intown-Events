@@ -1,0 +1,212 @@
+/* ================= General Admin Panel Styling ================= */
+.admin-panel {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Panel Title */
+.admin-panel h2 {
+  font-size: 36px; /* adjust as needed */
+  font-weight: bold;
+  margin-bottom: 20px;
+  color:  #ffcc00;; /* optional: matches your theme */
+  text-align: center; /* ✅ centers the title */
+}
+
+
+/* ================= Admin Form Card ================= */
+.admin-form-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+  display: grid;
+  gap: 12px;
+}
+
+.admin-form-card input[type="text"],
+.admin-form-card input[type="date"],
+.admin-form-card input[type="time"],
+.admin-form-card input[type="number"],
+.admin-form-card select,
+.admin-form-card textarea {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  width: 100%;
+}
+
+.admin-form-card textarea {
+  resize: vertical;
+}
+
+.admin-form-card label {
+  font-weight: bold;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-form-card button {
+  padding: 10px 20px;
+  background: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  width: fit-content;
+}
+
+.admin-form-card button:hover {
+  background: #b0060f;
+}
+
+/* ================= Events Grid ================= */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+/* ================= Admin Event Card ================= */
+.admin-event-card {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+  cursor: pointer;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.admin-event-card:hover {
+  transform: translateY(-5px);
+}
+
+.admin-event-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.admin-event-card h4 {
+  margin-bottom: 6px;
+  color: #222;
+  font-size: 16px;
+  text-align: center;
+}
+
+.admin-event-card p {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 4px;
+  text-align: center;
+}
+
+.admin-event-card .premium-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #ffcc00;
+  color: #000;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.admin-event-card .actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.admin-event-card .actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.admin-event-card .actions button.edit {
+  background: #555;
+  color: #fff;
+}
+
+.admin-event-card .actions button.delete {
+  background: #d11a2a;
+  color: #fff;
+}
+
+.admin-event-card .actions button:hover {
+  opacity: 0.9;
+}
+
+/* ================= Tabs ================= */
+.admin-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.admin-tabs button {
+  padding: 8px 16px;
+  border: none;
+  background: #e50914;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.admin-tabs button.active {
+  background: #e50914;
+}
+
+.admin-tabs button:hover {
+  background: #ffcc00;
+}
+
+/* ================= Back Button ================= */
+.back-btn {
+  background-color:#e50914;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.back-btn:hover {
+  background-color: #ffcc00;
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 768px) {
+  .events-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+
+  .admin-event-card img {
+    height: 130px;
+  }
+}
+

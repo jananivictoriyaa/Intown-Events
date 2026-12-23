@@ -1,0 +1,141 @@
+/* Full-page container */
+.event-details-container {
+  display: flex;
+  justify-content: center;  /* center horizontally */
+  align-items: flex-start;  /* lift container higher */
+  min-height: 100vh;
+  width: 100vw;
+  background-color: #f9f9f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 20px 20px 20px;
+  box-sizing: border-box;
+}
+
+/* Wider rectangle card */
+.event-details-flex {
+  display: flex;
+  flex-direction: row;      /* image left, content right */
+  align-items: flex-start;
+  width: 800px;             /* increased width */
+  max-width: 95%;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  padding: 25px;
+  box-sizing: border-box;
+  gap: 25px;                /* more space between image and content */
+}
+
+/* Left-aligned image */
+.event-details-img {
+  width: 35%;               /* slightly smaller relative width */
+  max-height: 220px;        /* keep height reasonable */
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+/* Right side: text + buttons */
+.event-info-container {
+  width: 65%;               /* take remaining space */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Info text */
+.event-info {
+  text-align: left;
+}
+
+.event-info h2 {
+  margin-top: 0;
+  color: #e50914;
+  font-size: 1.7rem;
+}
+
+.event-info p {
+  margin: 6px 0;
+  font-size: 1rem;
+}
+
+/* Buttons at bottom */
+.buttons-container {
+  display: flex;
+  justify-content: flex-start;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.event-btn {
+  padding: 10px 16px;
+  background-color: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-size: 1rem;
+}
+
+.event-btn:hover {
+  background-color:  #ffcc00;
+  color: #000;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .event-details-flex {
+    flex-direction: column; /* stack on smaller screens */
+    width: 90%;
+    padding: 20px;
+  }
+
+  .event-details-img {
+    width: 80%;
+    max-height: 180px;
+    align-self: center;
+  }
+
+  .event-info-container {
+    width: 100%;
+  }
+
+  .buttons-container {
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .event-btn {
+    width: 48%;
+  }
+}
+
+@media (max-width: 480px) {
+  .event-details-flex {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .event-details-img {
+    max-height: 120px;
+    width: 100%;
+  }
+
+  .buttons-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .event-btn {
+    width: 100%;
+  }
+
+  .event-info h2 {
+    font-size: 1.4rem;
+  }
+
+  .event-info p {
+    font-size: 0.9rem;
+  }
+}

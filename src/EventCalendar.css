@@ -1,0 +1,74 @@
+.calendar-wrapper {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.calendar-wrapper h3 {
+  color: #e50914;
+  margin-bottom: 12px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.react-calendar {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.react-calendar__tile.has-event {
+  background: #e50914;
+  color: #fff;
+  border-radius: 8px;
+}
+
+.react-calendar__tile.has-event:hover {
+  background: #b0060f;
+}
+
+.calendar-events {
+  margin-top: 12px;
+}
+
+.calendar-event-card {
+  display: flex;
+  align-items: center;
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.calendar-event-card:hover {
+  transform: scale(1.03);
+}
+
+.calendar-thumb {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.calendar-event-title {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.calendar-event-time {
+  font-size: 13px;
+  color: #555;
+}
+
+.no-events {
+  color: #666;
+  text-align: center;
+  font-size: 14px;
+  margin-top: 8px;
+}

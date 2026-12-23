@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: intown-events-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: MONGO_URI
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false

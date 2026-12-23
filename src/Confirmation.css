@@ -1,0 +1,51 @@
+.confirmation-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.confirmation-container h2 {
+  text-align: center;
+  font-size:30px;
+  color:#e50914;
+  margin-bottom: 20px; /* optional: adds spacing below the title */
+}
+
+
+.confirmation-card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.confirmation-card img {
+  width: 250px;
+  border-radius: 12px;
+}
+
+.confirmation-details h3 {
+  color: #e50914;
+}
+
+.confirmation-details p {
+  font-size: 15px;
+  margin: 6px 0;
+}
+
+.confirmation-details button {
+  background: #e50914;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.confirmation-details button:hover {
+  background:  #ffcc00;
+}

@@ -1,0 +1,61 @@
+.manage-users-container {
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 1000px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.manage-users-header {
+  display: flex;
+  justify-content: center; /* centers the h2 */
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.manage-users-header h2 {
+  color: #ffcc00;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+
+
+/* Table styling similar to event bookings */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+/* Match font and style of Admin Booking table */
+.user-table th {
+  background-color: #e50914;
+  color: white;
+  /*font-weight: 600;
+  font-size: 15px; /* same as Admin Booking */
+  text-transform: capitalize;
+  /*letter-spacing: 0.5px;*/
+}
+
+.user-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.user-table tr:hover {
+  background-color: #eaf2ff;
+}
+

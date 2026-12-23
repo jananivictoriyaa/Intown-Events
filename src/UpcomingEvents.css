@@ -1,0 +1,129 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 25px; /* more space between sections */
+}
+
+.upcoming-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px; /* slightly larger padding */
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.upcoming-section h3 {
+  color: #e50914;
+  margin-bottom: 15px; /* more space under heading */
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Event cards */
+.upcoming-card, .calendar-event-card {
+  display: flex;
+  align-items: center;
+  background: #f8f9fa;
+  border-radius: 10px;
+  margin-bottom: 12px; /* more space between cards */
+  padding: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.upcoming-card:hover, .calendar-event-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.upcoming-img {
+  width: 55px; 
+  height: 55px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.upcoming-info h4 {
+  margin: 0;
+  font-size: 15px;
+  color: #222;
+}
+
+.upcoming-info p {
+  margin: 0;
+  font-size: 12px;
+  color: #555;
+}
+
+.upcoming-countdown {
+  font-size: 13px;
+  color: #e50914;
+  font-weight: bold;
+}
+
+/* Calendar styling */
+.custom-calendar {
+  width: 100%;
+  max-width: 260px;
+  margin-top: 30px; /* increased space from events */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  font-size: 0.85rem;
+}
+
+/* Calendar styling */
+.custom-calendar {
+  width: 100%;
+  max-width: 260px;
+  margin-top: 30px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  font-size: 0.85rem;
+}
+
+/* Calendar navigation */
+.react-calendar__navigation {
+  padding: 5px 8px;
+}
+
+.react-calendar__navigation__label {
+  font-size: 14px;
+  color: #222; /* month/year in black */
+  font-weight: bold;
+}
+
+/* All calendar dates text in black */
+.react-calendar__tile {
+  height: 32px;       
+  line-height: 32px;
+  font-size: 0.75rem;
+  margin: 3px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  color: #222 !important; /* force black text for all dates */
+}
+
+.react-calendar__tile:hover {
+  background: #ffeded;
+  color: #222;
+}
+
+/* Today highlight */
+.react-calendar__tile--now {
+  background: #FFD700; /* yellow */
+  color: #222;
+  font-weight: bold;
+}
+
+/* Selected date */
+.react-calendar__tile--active {
+  background: #ffcccc; /* light red */
+  color: #222;
+  font-weight: bold;
+}

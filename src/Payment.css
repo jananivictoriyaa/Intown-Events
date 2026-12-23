@@ -1,0 +1,46 @@
+.payment-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+h2 {
+  text-align: center;
+  font-size:30px;
+  color:#e50914;
+  margin-bottom: 20px; /* optional: adds spacing below the title */
+}
+
+
+.payment-summary h3 {
+  color: #e50914;
+}
+
+.payment-options {
+  margin: 20px 0;
+  text-align: left;
+}
+
+.payment-options label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.payment-container button {
+  background: #e50914;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.payment-container button:hover {
+  background:  #ffcc00;
+}
